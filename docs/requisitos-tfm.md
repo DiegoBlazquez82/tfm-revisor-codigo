@@ -24,11 +24,11 @@ que usa LangGraph, un modelo local, seguridad, CI/CD y pruebas.
 | 1d | README: estructura del proyecto | `README.md` §4 | Hecho |
 | 1e | README: funcionalidades principales | `README.md` §5 | Hecho |
 | 1f | README: usuario y contraseña de prueba (si hay login) | `README.md` §6 | Hecho: no aplica, no hay login |
-| 2 | Código fuente en **repositorio público** de GitHub (o privado justificado, con permisos para el email que indica el PDF) | Carpeta local, sin remoto | **Pendiente** |
-| 3 | Despliegue o publicación (recomendado) con URL, añadida también a la documentación | Ver «Despliegue» abajo | **Pendiente** |
-| 4 | Slides con URL pública o documento adjunto en el repositorio | — | **Pendiente** |
-| 5 | Vídeo con explicación y **captura de pantalla obligatoria**; URL pública | — | **Pendiente** |
-| — | La documentación, la información de despliegue y las slides deben estar también en el directorio del código | `docs/`, `README.md`; faltan las slides | Parcial |
+| 2 | Código fuente en **repositorio público** de GitHub (o privado justificado, con permisos para el email que indica el PDF) | https://github.com/DiegoBlazquez82/tfm-revisor-codigo | Hecho |
+| 3 | Despliegue o publicación (recomendado) con URL, añadida también a la documentación | PR de demostración: https://github.com/DiegoBlazquez82/tfm-revisor-codigo/pull/1 (comentario generado en local y publicado a mano; ver «Despliegue» abajo). URL en el README | Hecho |
+| 4 | Slides con URL pública o documento adjunto en el repositorio | `docs/presentacion.pptx`, enlazado en el README | Hecho |
+| 5 | Vídeo con explicación y **captura de pantalla obligatoria**; URL pública | https://youtu.be/dri-eIdK1gA (guion en `docs/guion-video-texto.md`). URL en el README | Hecho |
+| — | La documentación, la información de despliegue y las slides deben estar también en el directorio del código | `README.md`, `docs/` (incluida `docs/presentacion.pptx`) | Hecho |
 | — | Formulario de entrega (nombre, email de inscripción, URLs, usuario de prueba) | Lección «Proyecto Final» del campus | **Pendiente (lo envía el autor)** |
 
 ## Fecha de entrega: hay una contradicción que aclarar
@@ -66,8 +66,9 @@ elimina el riesgo. Opciones para la demostración, de más a menos segura:
 ## Checklist de entrega
 
 - [ ] Preguntar al tutor por la fecha (26/10 frente a 30/11).
-- [ ] Publicar el repositorio en GitHub (público) y comprobar que no hay secretos ni datos de la empresa.
-- [ ] Abrir PRs de demostración y copiar la URL de uno al README (enlace de despliegue).
-- [ ] Grabar el vídeo (captura de pantalla obligatoria) y subirlo; copiar la URL al README.
-- [ ] Preparar las slides, subirlas y copiar la URL al README (o adjuntarlas en `docs/`).
+- [x] Publicar el repositorio en GitHub (público). La IP interna se quitó de la documentación, pero
+  sigue en el historial de dos commits antiguos.
+- [x] Abrir un PR de demostración y copiar su URL al README (enlace de despliegue).
+- [x] Grabar el vídeo (captura de pantalla obligatoria) y subirlo; copiar la URL al README.
+- [x] Preparar las slides y adjuntarlas en `docs/` con enlace en el README.
 - [ ] Rellenar el formulario de la lección «Proyecto Final».

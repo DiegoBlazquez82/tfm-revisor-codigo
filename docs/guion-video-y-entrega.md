@@ -21,7 +21,7 @@ Texto completo para leer: [guion-video-texto.md](guion-video-texto.md).
 | 0:30 | Slides 2–3 | Problema y arquitectura: tres agentes en paralelo y un agregador |
 | 1:30 | Slide 4 | Seguridad: `pull_request_target`, diff como dato, salida escapada. Contar el error corregido |
 | 2:30 | Terminal | Ejecutar `uv run pytest` (tests sin modelo). La revisión con el modelo se enseña con el resultado guardado (PR #1), porque Ollama va sin GPU |
-| 3:30 | Navegador | Abrir el PR de demostración y mostrar el comentario único; hacer un push y ver que se actualiza |
+| 3:30 | Navegador | Abrir el PR de demostración y mostrar el comentario único. No hacer push: el comentario se publicó a mano y un push no lo actualiza |
 | 4:30 | Slides 5–6 | Metodología y resultados frente a Bandit y Ruff |
 | 5:30 | Slide 7 | La mejora de la cita literal que no funcionó |
 | 6:15 | Slide 8 | Conclusiones y límites |
@@ -35,7 +35,7 @@ Rellenar a mano; no se ha enviado nada en nombre del autor.
 | Repositorio público | https://github.com/DiegoBlazquez82/tfm-revisor-codigo |
 | Despliegue / acceso | https://github.com/DiegoBlazquez82/tfm-revisor-codigo/pull/1 |
 | Slides | https://github.com/DiegoBlazquez82/tfm-revisor-codigo/blob/main/docs/presentacion.pptx |
-| Vídeo | URL del vídeo **(pendiente)** |
+| Vídeo | https://youtu.be/dri-eIdK1gA |
 | Usuario y contraseña de prueba | No aplica: no hay login |
 
 Antes de enviar: comprobar que el README tiene todos los enlaces y que la fecha límite es la correcta

@@ -51,7 +51,13 @@ esperarla en directo. Ese resultado es el comentario de este pull request.
 [ABRE https://github.com/DiegoBlazquez82/tfm-revisor-codigo/pull/1]
 
 Este es un pull request de demostración con tres fallos deliberados. Aquí está el comentario del
-revisor con cuatro hallazgos. Debo ser claro: no lo ha publicado el workflow automático, porque mi
+revisor con cuatro hallazgos. Encontró los tres fallos y avisa de que no hay tests. Fíjate en una
+cosa: marcó el secreto y la inyección SQL con gravedad baja, cuando deberían ser altas. Es un ejemplo
+del ruido de un modelo pequeño del que hablaré en los resultados.
+
+[SEÑALA LOS DOS ICONOS AMARILLOS]
+
+Debo ser claro: el comentario no lo ha publicado el workflow automático, porque mi
 servidor de Ollama está en una red interna y el repositorio es público, y por seguridad no he dejado
 un runner permanente. Generé el comentario ejecutando el revisor en mi máquina y lo publiqué a mano. El
 workflow está en el repositorio y se activaría con un runner propio.

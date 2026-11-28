@@ -122,7 +122,7 @@ GitHub Actions.
 | Repositorio público de GitHub | https://github.com/DiegoBlazquez82/tfm-revisor-codigo |
 | Despliegue / acceso al proyecto en funcionamiento | https://github.com/DiegoBlazquez82/tfm-revisor-codigo/pull/1 |
 | Slides de la presentación | https://github.com/DiegoBlazquez82/tfm-revisor-codigo/blob/main/docs/presentacion.pptx |
-| Vídeo (explicación con captura de pantalla) | **[PENDIENTE: URL]** |
+| Vídeo (explicación con captura de pantalla) | https://youtu.be/dri-eIdK1gA |
 
 ## Documentación
 
